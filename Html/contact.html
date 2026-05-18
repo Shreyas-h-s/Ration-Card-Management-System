@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Management</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url(../images/contact-bg.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #88bce7;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            position: relative;
+            animation: fadeIn ease 1s;
+            margin-left: 700px;
+        }
+
+        @keyframes fadeIn {
+            0% { opacity:0; }
+            100% { opacity:1; }
+
+            0% { transform: translateY(-50px); }
+            100% { transform: translateY(0); }
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .navbar {
+            background-color:  #A7BEAE;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+            animation: slideIn ease 1s;
+            height: 25px;
+            
+        }
+
+        @keyframes slideIn {
+            0% { transform: translateY(-50px); }
+            100% { transform: translateY(0); }
+        }
+
+        .navbar a {
+            color: #fff;
+            text-decoration: none;
+            margin-right: 20px;
+            transition: all 0.3s ease;
+            border-radius: 5px;
+            float: right;
+            padding: 5px 10px;
+            background-color: #A7BEAE; /* Set default background color */
+        }
+
+        .navbar a:hover {
+            background-color: #151516; /* Change background color to blue on hover */
+        }
+
+        .footer {
+            text-align: center;
+            color: #060505;
+            font-size: 14px;
+            margin-top: 30px;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fas fa-id-card-alt"></i> Ration Card Management</h1>
+        <div class="navbar">
+            <a href="main.html" class="back-button"><i class="fas fa-arrow-left"></i> BACK</a>
+        </div>
+
+        <!-- Content Section -->
+        <div class="content">
+            <!-- Your contact information, form, and map container goes here -->
+            <div class="contact-info">
+                <h2>Our Office</h2>
+                <p>Ration Cards Inc.</p>
+                <p>123 Main Street</p>
+                <p>City, State, Zip Code</p>
+                <p>Country</p>
+            </div>
+
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+                <p>Email: <a href="mailto:info@rationcards.com">info@rationcards.com</a></p>
+                <p>Phone: 1-800-RATION</p>
+                <p>Fax: 123-456-7890</p>
+                <p>Hours of Operation: Monday to Friday, 9:00 AM to 5:00 PM</p>
+                <p>Social Media:</p>
+                <ul>
+                    <li><a href="https://www.facebook.com/rationcards"><i class="fab fa-facebook"></i> Facebook</a></li>
+                    <li><a href="https://twitter.com/rationcards"><i class="fab fa-twitter"></i> Twitter</a></li>
+                    <li><a href="https://www.instagram.com/rationcards"><i class="fab fa-instagram"></i> Instagram</a></li>
+                </ul>
+            </div>
+             
+        </div>
+
+        <div class="footer">
+            &copy; 2024 Ration Cards. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>

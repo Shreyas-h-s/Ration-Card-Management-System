@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Management</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+             body {
+            font-family: Arial, sans-serif;
+            background: url(../images/about.jpeg) no-repeat right top;
+            height: 100vh; /* Set the height to 100% of the viewport height */
+            margin: 0;
+            padding: 0;
+            background-size: 50% 100%;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 50px 20px;
+            padding: 20px;
+            background-color: #f68cd3;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            position: relative;
+            animation: fadeIn 1s ease;
+            height: 90%;
+        }
+
+        .heading-container {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .heading-container h1 {
+            color: #333333;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .navbar {
+            background-color: #50a4f8;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: right;
+            animation: slideInUp 1s ease;
+        }
+
+        .navbar .back-btn {
+            color: #fff;
+            text-decoration: none;
+            padding: 8px 16px;
+            border: 2px solid transparent;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .navbar .back-btn:hover {
+            color: black;
+            background-color: #98b5f4;
+            border-color: #C2AEB3;
+        }
+
+        .info-section {
+            margin-bottom: 30px;
+            animation: fadeInUp 1s ease;
+        }
+
+        .info-section h2 {
+            color: #333333;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+
+        .info-section p {
+            margin-bottom: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            color: #0c0a0a;
+            font-size: 14px;
+            margin-top: 30px;
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideInUp {
+            from {
+                transform: translateY(50px);
+            }
+            to {
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="heading-container">
+            <h1><i class="fas fa-id-card-alt"></i> Ration Card Management</h1>
+        </div>
+
+        <div class="navbar">
+            <a href="main.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back</a>
+        </div>
+
+        <div class="info-section">
+            <h2>About Us</h2>
+            <p>Welcome to our Ration Card Management System, designed to streamline the process of receiving ration and checking application status for users, while providing administrative tools for efficient management.</p>
+            <p>By submitting the required form with essential information, users can track their application status and receive updates on when they can collect their ration. Our system ensures transparency and timely communication throughout the process.</p>
+
+            <h3>Key features for users:</h3>
+            <ul>
+                <li>Application Submission: Users can submit their application form with necessary details to apply for a ration card.</li>
+                <li>Application Status Check: Users can track the status of their application, whether it's active, in progress, or canceled.</li>
+                <li>Ration Collection Date: Users will be informed about the date when they can collect their ration, ensuring they are aware of the timeline for receiving benefits.</li>
+                <li>Add Dependency: Users can add dependents to their ration card to receive additional benefits.</li>
+                <li>View Ration Card: Users can view their ration card details, including the list of dependents added.</li>
+            </ul>
+        </div>
+
+        <div class="info-section">
+            <h2>Contact Us</h2>
+            <p>If you have any questions or need assistance, feel free to contact us:</p>
+            <p>Email: <a href="mailto:info@rationcards.com">info@rationcards.com</a></p>
+            <p>Phone: 1-800-RATION</p>
+        </div>
+
+        <div class="footer">
+            &copy; 2024 Ration Cards. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>

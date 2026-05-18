@@ -1,0 +1,48 @@
+<html>
+<body>
+<center><h2><font color=blue>
+update Employee Details<hr color=red>
+
+<?php
+   
+
+  $RATION CARD ID=$_POST['ID'];
+  
+
+$con=mysql_connect("localhost","root","");
+mysql_select_db("sms",$con);
+
+$records=mysql_query("select * from stu where regno='$n'");
+
+if($row=mysql_fetch_array($records))
+{
+
+?>
+<form method="post" action="update1.php">
+
+id Is: <input type="text" name="" value="<?php echo $row[9];?>"> <br><br>
+name Is: <input type="int" name="NAME" value="<?php echo $row[0];?>"> <br><br>
+dob Is: <input type="decimal" name="DOB" value="<?php echo $row[1];?>"> <br><br>
+fatherName Is: <input type="int" name="FATHER_NAME" readonly value="<?php echo $row[2];?>"> <br><br>
+motherName Is: <input type="int" name="MOTHER_NAME" value="<?php echo $row[3];?>"> <br><br>
+gender Is: <input type="int" name="GENDER" value="<?php echo $row[4];?>"> <br><br>
+address Is: <input type="int" name="ADDRESS" value="<?php echo $row[5];?>"> <br><br>
+contactno Is: <input type="int" name="CONTACT_NO" value="<?php echo $row[6];?>"> <br><br>
+wardno Is: <input type="int" name="WARD_NO" value="<?php echo $row[7];?>"> <br><br>
+status Is: <input type="int" name="dept" value="<?php echo $row[8];?>"> <br><br>
+
+
+
+
+<input type="submit" value="update Records">
+</form>
+
+<?php
+}
+  else
+{
+   echo"<br><bR>NO SUCH RECORDS FOUND...";
+}
+?>
+</body>
+</html>

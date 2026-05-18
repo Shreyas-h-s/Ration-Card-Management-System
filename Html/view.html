@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Global Styles */
+        body {
+            background-image: url(../images/55.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover; 
+        }
+
+        header {
+            background-color: #02195e;
+            color: #ffffff;
+            padding: 20px;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header-content img {
+            width: 60px;
+            height: 60px;
+            margin-right: 10px;
+        }
+
+        nav {
+            background-color: rgba(50, 76, 163, 0.8);
+            overflow: hidden;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+            border-radius: 0 0 10px 10px;
+            opacity: 1;
+            margin-bottom: 20px;
+            padding: 10px;
+            height: 60px;
+            padding: 20px 20px;
+        }
+
+        nav a {
+            font-size: 20px;
+            color: #ffffff;
+            text-align: center;
+            padding: 0px 25px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+            float: right;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        .container {
+            margin-top: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #abd5f8;
+            border-radius: 10px;
+            box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.05);
+            padding: 50px;
+            margin: 30px;
+            text-align: center;
+            width: 300px;
+        }
+
+        .card i {
+            color: #032279;
+        }
+
+        .card h2 {
+            margin-top: 20px;
+        }
+
+        .card p {
+            margin-top: 10px;
+        }
+
+        .card button {
+            background-color: #032279;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background-color: lightcyan; /* Change button color to green on hover */
+            color: black;
+        }
+
+        footer {
+            background-color: #6096fa;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 20px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-size: 20px;
+        }
+
+        footer a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 0px;
+        }
+
+        .card:hover {
+            box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="../images/icon.jpeg" alt="Icon">
+            <h1>RATION CARD MANAGEMENT SYSTEM</h1>
+        </div>
+    </header>
+    <nav>
+       <a href="customer.html">Back</a>
+    </nav>
+    <main>
+        <div class="container">
+            <div class="card">
+                <i class="fas fa-address-card fa-5x"></i>
+                <h2>View All Ration Card</h2>
+                <a href="../database connectivity.php"><button>View All</button></a>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-eye fa-5x"></i>
+                <h2>View Ration Card By Ward No</h2>
+                <a href="search1.html"><button>View by Ward No</button></a>
+            </div>
+            <div class="card">
+                <i class="fas fa-search-location icon fa-5x"></i>
+                <h2>View Ration Card By Area</h2>
+                <a href="search_by_area.html"><button>View by Area</button></a>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2024 Ration Card Management System. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        <p>Identification of beneficiaries/households under the National Food Security Act, 2013 (NFSA) and issuance of Antodaya Anna Yojana (AAY) and Priority Household (PHH) ration cards is dealt by the respective State Government / UT Administration.</p>
+    </footer>
+</body>
+</html>

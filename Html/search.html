@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* Global styles */
+        body {
+            background-image: url(../images/dd.jpeg);
+        background-repeat: no-repeat;
+        background-size: cover; 
+        }
+
+        /* Header styles */
+        .header {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            animation: slideDown 0.5s ease; /* Adding slide down animation */
+        }
+
+        /* Navigation styles */
+        nav {
+            text-align: right;
+            padding: 10px 20px;
+            background-color: #555;
+            transition: background-color 0.3s ease; /* Adding transition for nav background */
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            margin-right: 20px;
+            transition: color 0.3s ease; /* Adding transition for nav link color */
+        }
+
+        nav a:hover {
+            color: #ccc; /* Changing link color on hover */
+        }
+
+        /* Container styles */
+        .container {
+            max-width: 600px;
+            margin: 80px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /* Adding transitions for container */
+            animation: fadeIn 0.5s ease; /* Adding fade in animation */
+        }
+
+        /* Hover effect for container */
+        .container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2); /* Increasing shadow on hover */
+        }
+
+        /* Form styles */
+        form {
+            text-align: center;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            transition: border-color 0.3s ease; /* Adding transition for input border */
+        }
+
+        input[type="text"]:focus {
+            border-color: #555; /* Changing border color on focus */
+        }
+
+        input[type="submit"] {
+            background-color: #333;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease; /* Adding transition for button background */
+        }
+
+        input[type="submit"]:hover {
+            background-color: #555;
+        }
+
+        /* Keyframe animations */
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+            }
+            to {
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1><i class="fas fa-search"></i> Search Ration Card</h1>
+    </div>
+
+    <nav>
+        <a href="request.html"><i class="fas fa-arrow-left"></i> BACK </a>
+    </nav>
+    
+    <div class="container">
+        <div class="hero-image">
+            <div class="hero-text">
+                <form method="post" action="../search.php">
+                    <h2><i class="fab fa-searchengin"></i> Search Ration Card By ID</h2>
+                    <label for="uniqueID">Enter RATION CARD ID to Search the Status:</label><br>
+                    <input id="uniqueID" name="RATION_CARD_ID" type="text" placeholder="RATION CARD ID"><br><br>
+                    <input class="submit" type="submit" name="submit" value="Search Ration Card">
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

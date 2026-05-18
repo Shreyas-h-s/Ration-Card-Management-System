@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .form-container {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            margin-left:40%;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        input[type="text"], input[type="email"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            border: none;s
+            border-radius: 5px;
+            background-color: #28a745;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        .login-text {
+            text-align: center;
+            margin-top: 20px;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background: url(../images/zz.jpeg) center/cover fixed;
+            font-family: Arial, sans-serif; /* Change font for better readability */
+        }
+        .login-heading {
+    text-align: center;
+    margin-bottom: 20px; /* Added margin-bottom for spacing */
+}
+
+        nav {
+            background-color: rgba(21, 101, 88, 0.8); /* Semi-transparent background for navigation */
+            overflow: hidden;
+            position: sticky;
+            top: 0;
+            z-index: 1000; /* Ensure navigation stays above other content */
+            width: 100%;
+            border-radius: 0 0 10px 10px; /* Rounded corners at the bottom */
+            opacity: 1;
+            margin-bottom:20px;
+        }
+
+        .heading {
+            padding: 20px;
+            background: #05493E;
+            color: #ffffff;
+            font-size: 30px;
+            text-align: center;
+            margin: 0;
+            font-family:'Times New Roman', Times, serif;
+            display: flex; /* Use flexbox to align items */
+            align-items: center; /* Center items vertically */
+            justify-content: center; /* Center items horizontally */
+        }
+
+        .heading img {
+            width: 60px; /* Adjust the width of the icon */
+            height: 60px; /* Adjust the height of the icon */
+            margin-right: 10px; /* Add some space between icon and text */
+        }
+
+        nav a {
+            display: inline-block;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 25px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+            float: right; /* Align navbar elements to the right corner */
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent background on hover */
+            border-radius: 5px;
+        }
+
+       
+
+        
+
+        .btn {
+            background-color: #501a0d;
+            color: white;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #040b0e;
+        }
+        .getstarted{
+            background-color:rgb(231, 207, 28);
+            color: #000000;
+        }
+
+        footer {
+            background-color: #8BB6AF;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+
+        footer a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="heading">
+        <img src="../images/icon.jpeg" alt="Icon">
+        RATION CARD MANAGEMENT SYSTEM
+    </div>
+    <nav>
+        <a href="main.html"><i class="fa-solid fa-house"> </i>HOME</a>
+        <a href="admin-login.html"><i class="fa-solid fa-address-book"> </i>ADMIN</a>
+        
+    </nav>
+     <div class="form-container">
+    <form method="post" action="main.html">
+        <h2>Login</h2>  
+            <input type="text" name="fullname" placeholder=" Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+           
+                 <div class="pass">Forgot Password?</div>
+                <input type="submit" value="Login">
+                <div class="signup_link">
+                    Not have an account? <a href="signup.html">Signup</a>
+                </div>
+        </form>
+
+        
+    </div>
+    <footer>
+        &copy; 2024 Ration Card Management System. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+	<p>Identification of beneficiaries/households under the National Food Security Act, 2013 (NFSA) and issuance of Antodaya Anna Yojana (AAY) and Priority Household (PHH) ration cards is dealt by the respective State Government / UT Administration.</p>
+    </footer>
+</body>
+</html>

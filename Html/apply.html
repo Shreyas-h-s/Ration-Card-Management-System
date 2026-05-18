@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appllication For Ration Card</title>
+   
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image:url(../images/akki.jpeg);
+            background-repeat:no-repeat;
+            background-size:cover;
+            background-position:center;
+        }
+
+        header {
+            text-align: center;
+            background-image: linear-gradient(rgb(251, 190, 7), white);
+            color: black;
+            padding: 20px;
+            width: 100%;
+        }
+
+        .header-content {
+           
+            align-items: center;
+        }
+
+        .header-content img {
+            width: 70px;
+            height: 70px;
+            margin-right: 10px;
+        }
+
+        nav {
+            background-image: linear-gradient(to right,rgb(251, 190, 7), white);
+            overflow: hidden;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+            border-radius: 0 0 10px 10px;
+            opacity: 0.8;
+            margin-bottom: 20px;
+            padding: 10px;
+        }
+
+        nav a {
+            color: #060505;
+            text-align: center;
+            padding: 0px 25px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+            float: right;
+            font-weight: 600;
+        }
+
+        nav a:hover{
+            background-color: rgb(224, 188, 3);
+            width: 30px;
+            
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        form {
+            background-color:rgb(252, 206, 136);
+            padding: 20px;
+            border-radius: 8px;
+            opacity: 1;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        input[type="tel"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button[type="submit"] {
+            background-color: #815c04 ;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        button[type="submit"]:hover {
+            background-color: rgb(255, 255, 255);
+            color: #815c04;
+        }
+
+        /* CSS for table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="header-content">
+            <img src="../images/icon.jpeg" alt="Icon">
+            <h1>RATION CARD MANAGEMENT SYSTEM</h1>
+        </div>
+
+    </header>
+    <nav>
+        <a href="request.html"><i class="fa-solid fa-house"> </i>Back</a>
+    </nav>
+    <div class="container">
+        <form name="myform" method="POST" action="../app.php" enctype="multipart/form-data">
+            <center><h2>Apply For Ration Card</h2></center><br><br>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="NAME" required><br><br>
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="DOB" required><br><br>
+            <label for="fatherName">Father's Name:</label>
+            <input type="text" id="fatherName" name="FATHER_NAME" required><br><br>
+            <label for="motherName">Mother's Name:</label>
+            <input type="text" id="motherName" name="MOTHER_NAME" required><br><br>
+            <label for="gender">Gender:</label>
+            <select id="gender" name="GENDER" required>
+                <option value="">Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select><br><br>
+            <label for="address">Address:</label>
+            <input type="text" id="address" name="ADDRESS" required><br><br>
+            <label for="contactNo">Contact No:</label>
+            <input type="tel" id="contactNo" name="CONTACT_NO" required><br><br>
+            <label for="wardNo">Ward No:</label>
+            <select id="wardNo" name="WARD_NO" required>
+                <option value="">Select Ward No</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="13">13</option>
+                <option value="14">14</option>
+                <option value="15">15</option>
+                <option value="16">16</option>
+                <option value="17">17</option>
+                <option value="18">18</option>
+                <option value="19">19</option>
+                <option value="20">20</option>
+                </select><br><br>
+            <label for="area">Area:</label>
+	    <select id="area" name="AREA" required>
+    		<option>Select Area</option>
+    		<option>Saraswathi nagara Nituvalli</option>
+    		<option>Rajivagandhi badvane davangere</option>
+    		<option>Nituvalli davangere</option>
+                <option>SM krishna nagar davangere</option>
+                <option>Industrial area davangere</option>
+                <option>Vijyanagar badavane davanere</option>
+                <option>Sps nagar budal road davangere</option>
+                <option>Devrajarasa badavane davangere</option>
+                <option>Bhagiratha Circle davangere</option>
+                 <option>Anjaneya badavane davangere</option>
+                 <option>Chickmani Layout Nittuvalli</option>
+                 <option>Vinobnagar davangere</option>
+                 <option>KTG Nagar davangere</option> 
+	    </select><br><br>
+        <label for="image">Upload Image:</label>
+        <input type="file" id="image" name="image" accept="image/*" required><br><br>
+        
+            <center><button  onclick="return logincheck();" type="submit">Apply</button></center>
+        </form>
+    </div>
+
+    
+    <script>
+        function logincheck()
+    {
+            var name=document.myform.NAME.value;
+            var fname=document.myform.FATHER_NAME.value;
+            var mname=document.myform.MOTHER_NAME.value;
+            var add=document.myform.ADDRESS.value;
+            var cont=document.myform.CONTACT_NO.value;
+        if(name=="")
+        {
+            alert("Please Enter User Name");
+            document.myform.NAME.focus();
+            return false;
+        }
+        else{
+            var numericExpression=/^[a-zA-Z\s]+$/;
+            if(!document.myform.NAME.value.match(numericExpression))
+            {
+                alert("Name Should Be Alphabet !!!");
+                document.myform.NAME.focus();
+                return false;
+            }
+        }
+
+        if(fname=="")
+        {
+            alert("Please Enter Father Name");
+            document.myform.FATHER_NAME.focus();
+            return false;
+        }
+        else{
+            var numericExpression=/^[a-zA-Z\s]+$/;
+            if(!document.myform.FATHER_NAME.value.match(numericExpression))
+            {
+                alert("Father Name Should Be Alphabet !!!");
+                document.myform.FATHER_NAME.focus();
+                return false;
+            }
+        }
+
+        if(mname=="")
+        {
+            alert("Please Enter Mother Name");
+            document.myform.MOTHER_NAME.focus();
+            return false;
+        }
+        else{
+            var numericExpression=/^[a-zA-Z\s]+$/;
+            if(!document.myform.MOTHER_NAME.value.match(numericExpression))
+            {
+                alert("Mother Name Should Be Alphabet !!!");
+                document.myform.MOTHER_NAME.focus();
+                return false;
+            }
+        }
+
+        if(add=="")
+        {
+            alert("Please Enter Your Address");
+            document.myform.ADDRESS.focus();
+            return false;
+        }
+        else{
+            var numericExpression=/^[a-zA-Z\s]+$/;
+            if(!document.myform.ADDRESS.value.match(numericExpression))
+            {
+                alert("Address Should Be Alphabet !!!");
+                document.myform.ADDRESS.focus();
+                return false;
+            }
+        }
+
+        if(cont=="")
+        {
+            alert("Please Enter Your Contact Number");
+            document.myform.CONTACT_NO.focus();
+            return false;
+        }
+        else {
+            var numericExpression=/^[0-9]+$/;
+            if (!document.myform.CONTACT_NO.value.match(numericExpression)) {
+                alert("Contact No Should Be Digit !!!");
+                document.myform.CONTACT_NO.focus();
+                return false;
+            } else if (document.myform.CONTACT_NO.value.length != 10) {
+                alert("It Should Be Contain 10 Digit !!!");
+                document.myform.CONTACT_NO.focus();
+                return false;
+            }
+        }
+
+    }
+
+      
+    </script>
+</body>
+</html>

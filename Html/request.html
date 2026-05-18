@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <style>
+	
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Global Styles */
+body {
+    background-image: url(../images/all2.jpeg);
+        background-repeat: no-repeat;
+        background-size: cover; 
+}
+
+header {
+    background-color: #845b03;
+    color: #ffffff;
+    padding: 20px;
+    
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-content img {
+    width: 60px;
+    height: 60px;
+    margin-right: 10px;
+}
+
+ nav {
+            background-color: rgba(227, 232, 231, 0.8); /* Semi-transparent background for navigation */
+            overflow: hidden;
+            position: sticky;
+            top: 0;
+            z-index: 1000; /* Ensure navigation stays above other content */
+            width: 100%;
+            border-radius: 0 0 10px 10px; /* Rounded corners at the bottom */
+            opacity: 1;
+            margin-bottom:20px;
+	    padding:10px;
+        }
+
+  nav a {
+            display: inline-block;
+            color: #050404;
+            font-weight: 600;
+            font-size: 20px;
+            text-align: center;
+            padding: 0px 25px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+            float: right; /* Align navbar elements to the right corner */
+        }
+
+main {
+    padding: 20px;
+}
+
+.container {
+    margin-top:10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background-color: #ece9de;
+    border-radius: 10px;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.05);
+    padding: 40px;
+    margin: 20px;
+    text-align: center;
+    width: 300px;
+    margin-right: 10px;
+    margin-left: 50px;
+}
+
+
+
+.card i {
+    color: #7b6804;
+}
+
+.card h2 {
+    margin-top: 30px;
+}
+
+.card p {
+    margin-top: 20px;
+}
+
+.card button {
+    background-color: #7b6804;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+    opacity: 0.7;
+    font-size: 20px;
+}
+
+footer {
+            background-color:  #845b03;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            opacity: 0.8;
+            font-size: 20px;
+        }
+
+        footer a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+       /* Navbar hover effect */
+nav a:hover {
+    background-color:white; /* Semi-transparent background on hover */
+    border-radius: 0px;
+    padding: 0px 30px;
+    color: black;
+}
+
+/* Card button hover effect */
+.card button:hover {
+    background-color: white; /* Change to a darker shade of blue on hover */
+    color: #7b6804;
+    font-weight: 600;
+}
+
+/* Card hover effect */
+.card:hover {
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1); /* Add shadow on hover for depth effect */
+}
+
+
+
+    </style>
+    
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <img src="../images/icon.jpeg" alt="Icon">
+            <h1>RATION CARD MANAGEMENT SYSTEM</h1>
+        </div>
+    </header>
+    <nav>
+       <a href="customer.html">Back</a>
+            
+        
+    </nav>
+    <main>
+        <div class="container">
+            <div class="card">
+                <i class="fas fa-address-card fa-5x"></i>
+                <h2>Request for Ration Card</h2>
+                <p>Apply for a new ration card to avail benefits.</p>
+                <a href="apply.html"><button>Apply Now</button></a>
+            </div>
+            <div class="card">
+                <i class="fas fa-clipboard-check fa-5x"></i>
+                <h2>Eligibility Check</h2>
+                <p>Check basic eligibility and required documents before applying.</p>
+                <a href="eligibility.html"><button>CHECK</button></a>
+            </div>
+            <div class="card">
+                <i class="fas fa-edit fa-5x"></i>
+                <h2>STATUS</h2>
+                <p>View Your Ration Card Status.</p>
+                 <a href="search.html"><button>STATUS</button></a>
+                 
+            </div>
+           
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2024 Ration Card Management System. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        <p>Identification of beneficiaries/households under the National Food Security Act, 2013 (NFSA) and issuance of Antodaya Anna Yojana (AAY) and Priority Household (PHH) ration cards is dealt by the respective State Government / UT Administration.</p>
+    </footer>
+</body>
+</html>

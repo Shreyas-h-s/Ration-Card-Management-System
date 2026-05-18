@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Search</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            background-image: url(../images/gh.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover; 
+            margin: 0; /* Reset default margin */
+            padding: 0; /* Reset default padding */
+        }
+
+        nav {
+            text-align: right; /* Align the navigation to the right */
+            padding: 10px 20px;
+            background-color: transparent;
+        }
+
+        nav a {
+            color: black;
+            text-decoration: none;
+            font-size: 16px;
+            margin-right: 20px;
+        }
+
+        nav a:hover{
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            border-radius: 3px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 210px auto;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        form {
+            text-align: center;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            background-color: #333;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #555;
+        }
+
+        /* Footer Styles */
+        footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: #7acef2;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fas fa-search"></i> Search Ration Card by Ward Number</h1>
+        <nav>
+            <a href="view.html"><i class="fas fa-arrow-left"></i> BACK</a>
+        </nav>
+        <form action="../search1.php" method="POST">
+            <input type="text" name="WARD_NO" placeholder="Enter Ward Number" required>
+            <br>
+            <input type="submit" value="Search">
+        </form>
+    </div>
+    <footer>
+        Developed By SS Team<br>
+        © 2024 Ration Card Management System. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+    </footer>
+</body>
+</html>
